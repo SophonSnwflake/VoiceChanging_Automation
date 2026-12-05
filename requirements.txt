@@ -1,0 +1,5 @@
+numpy
+pedalboard==0.8.9
+PyYAML
+scipy
+soundfile

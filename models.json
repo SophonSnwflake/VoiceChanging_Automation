@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "ddsp62_mutsumi_s20000",
+      "voice_id": "mutsumi",
+      "display_name": "若叶睦 / Mutsumi",
+      "engine": "ddsp-svc",
+      "version": "6.2",
+      "engine_id": "ddsp62_s20000",
+      "checkpoint": "DDSP/DDSP-SVC-6.2/models/Mutsumi/model_20000.pt",
+      "config": "DDSP/DDSP-SVC-6.2/models/Mutsumi/config.yaml",
+      "parameters": {
+        "key": 0,
+        "speaker_id": 1,
+        "infer_step": 50,
+        "method": "euler",
+        "t_start": 0.0
+      }
+    },
+    {
+      "id": "ddsp62_anon_s12000",
+      "voice_id": "anon",
+      "display_name": "千早爱音 / Anon",
+      "engine": "ddsp-svc",
+      "version": "6.2",
+      "engine_id": "ddsp62_s12000",
+      "checkpoint": "DDSP/DDSP-SVC-6.2/models/Anon/model_12000.pt",
+      "config": "DDSP/DDSP-SVC-6.2/models/Anon/config.yaml",
+      "parameters": {
+        "key": 0,
+        "speaker_id": 1,
+        "infer_step": 50,
+        "method": "euler",
+        "t_start": 0.0
+      }
+    },
+    {
+      "id": "ddsp62_taki_s20000",
+      "voice_id": "taki",
+      "display_name": "椎名立希 / Taki",
+      "engine": "ddsp-svc",
+      "version": "6.2",
+      "engine_id": "ddsp62_s20000",
+      "checkpoint": "DDSP/DDSP-SVC-6.2/models/Taki/model_20000.pt",
+      "config": "DDSP/DDSP-SVC-6.2/models/Taki/config.yaml",
+      "parameters": {
+        "key": 0,
+        "speaker_id": 1,
+        "infer_step": 50,
+        "method": "euler",
+        "t_start": 0.0
+      }
+    },
+    {
+      "id": "ddsp62_soyo_s14000",
+      "voice_id": "soyo",
+      "display_name": "长崎素世 / Soyo",
+      "engine": "ddsp-svc",
+      "version": "6.2",
+      "engine_id": "ddsp62_s14000",
+      "checkpoint": "DDSP/DDSP-SVC-6.2/models/Soyo/model_14000.pt",
+      "config": "DDSP/DDSP-SVC-6.2/models/Soyo/config.yaml",
+      "parameters": {
+        "key": 0,
+        "speaker_id": 1,
+        "infer_step": 50,
+        "method": "euler",
+        "t_start": 0.0
+      }
+    },
+    {
+      "id": "ddsp62_tomori_s30000",
+      "voice_id": "tomori",
+      "display_name": "高松灯 / Tomori",
+      "engine": "ddsp-svc",
+      "version": "6.2",
+      "engine_id": "ddsp62_s30000",
+      "checkpoint": "DDSP/DDSP-SVC-6.2/models/Tomori/model_30000.pt",
+      "config": "DDSP/DDSP-SVC-6.2/models/Tomori/config.yaml",
+      "parameters": {
+        "key": 0,
+        "speaker_id": 1,
+        "infer_step": 50,
+        "method": "euler",
+        "t_start": 0.0
+      }
+    }
+  ]
+}
